@@ -12,12 +12,12 @@ In order to get started create a new directory on that you will be uses as your
 local work area, and check out NSS and NSPR. (Note that there's no git mirror of
 NSPR and you require mercurial to get the latest NSPR source.)
 
-    git clone https://github.com/nss-dev/nss.git
-    hg clone https://hg.mozilla.org/projects/nspr
+    git clone https://github.com/mozilla/nss-infra-testing
+    git clone https://github.com/mozilla/nspr
 
 NSS can also be cloned with mercurial
 
-    hg clone https://hg.mozilla.org/projects/nss
+    hg clone https://hg-edge.mozilla.org/conduit-testing/nss-infra-testing
 
 ## Building NSS
 
